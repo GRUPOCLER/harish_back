@@ -1,0 +1,7 @@
+﻿year,opening,opening_date,average,closing,closing_date,observations,source,applied
+2021,19.892,2020-12-31,20.284382730923696,20.514,2021-12-30,249,https://fred.stlouisfed.org/series/DEXMXUS,True
+2022,20.514,2021-12-30,20.120828399999997,19.496,2022-12-30,250,https://fred.stlouisfed.org/series/DEXMXUS,True
+2023,19.496,2022-12-30,17.733420080321284,16.8998,2023-12-29,249,https://fred.stlouisfed.org/series/DEXMXUS,True
+2024,16.8998,2023-12-29,18.30622310756972,20.8557,2024-12-31,251,https://fred.stlouisfed.org/series/DEXMXUS,True
+2025,20.8557,2024-12-31,19.205178,18.0057,2025-12-31,250,https://fred.stlouisfed.org/series/DEXMXUS,False
+2025,20.83,2024-12-31,19.19,18.01,2025-12-31,,Workbook Cemex and Gruma currency note,True

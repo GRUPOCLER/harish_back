@@ -1,0 +1,3 @@
+[deploy]
+startCommand = "python serve.py"
+healthcheckPath = "/health"
